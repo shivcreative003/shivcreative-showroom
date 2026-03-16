@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Shiv Creative Showroom</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#444;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.slider{
+width:100%;
+height:300px;
+overflow:hidden;
+text-align:center;
+}
+
+.slide{
+width:100%;
+height:300px;
+display:none;
+}
+
+section{
+padding:30px;
+background:white;
+margin:20px;
+border-radius:10px;
+}
+
+.products{
+display:flex;
+gap:20px;
+}
+
+.product{
+background:#eee;
+padding:15px;
+border-radius:8px;
+width:30%;
+text-align:center;
+}
+
+.product img{
+width:200px;
+border-radius:8px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header id="home">
+
+<h1>Shiv Creative Showroom</h1>
+<p>Curtains, Blinds & Sofa Fabrics</p>
+
+</header>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+<div class="slider">
+
+<img class="slide" src="curtain.jpeg">
+<img class="slide" src="roman.jpeg">
+<img class="slide" src="sofa.jpeg">
+
+</div>
+
+
+<section>
+
+<h2>About Our Showroom</h2>
+
+<p>
+Shiv Creative Showroom provides high quality curtains,
+roman blinds, roller blinds and sofa fabrics.
+We also provide measurement, stitching and fitting services.
+</p>
+
+</section>
+
+
+<section id="products">
+
+<h2>Our Products</h2>
+
+<div class="products">
+
+<div class="product">
+
+<img src="curtain.jpeg">
+
+<h3>Designer Curtains</h3>
+
+<p>Beautiful curtains for every window.</p>
+
+</div>
+
+
+<div class="product">
+
+<img src="roman.jpeg">
+
+<h3>Roman Blinds</h3>
+
+<p>Modern stylish window blinds.</p>
+
+</div>
+
+
+<div class="product">
+
+<img src="sofa.jpeg">
+
+<h3>Sofa Fabrics</h3>
+
+<p>Premium sofa fabrics for living room.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="services">
+
+<h2>Our Services</h2>
+
+<ul>
+
+<li>Home Measurement</li>
+<li>Curtain Stitching</li>
+<li>Curtain Fitting</li>
+<li>Interior Suggestions</li>
+
+</ul>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+
+Owner : Makrand Shirke <br>
+Showroom : Shiv Creative Showroom <br>
+Location : Baramati <br>
+Phone : 7774070761
+
+</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Shiv Creative Showroom</p>
+
+</footer>
+
+
+<script>
+
+let index = 0;
+
+showSlides();
+
+function showSlides() {
+
+let i;
+
+let slides = document.getElementsByClassName("slide");
+
+for (i = 0; i < slides.length; i++) {
+
+slides[i].style.display = "none";
+
+}
+
+index++;
+
+if (index > slides.length) {
+
+index = 1;
+
+}
+
+slides[index-1].style.display = "block";
+
+setTimeout(showSlides, 2000);
+
+}
+
+</script>
+
+
+</body>
+
+</html>
